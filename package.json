@@ -14,7 +14,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "zenn-cli": "^0.5.15"
+    "zenn-cli": "^0.5.17"
   },
   "devDependencies": {
     "sharp": "^0.35.5",
